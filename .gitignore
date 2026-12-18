@@ -1,0 +1,14 @@
+# Participant data and derived outputs must never be committed
+data/
+*.xlsx
+*.xls
+*.csv
+*.sav
+*.dta
+*.pkl
+results.json
+tables.json
+fig/
+
+__pycache__/
+.venv/
